@@ -1,7 +1,7 @@
 OK_FORMAT = True
 
 test = {   'name': 'q3',
-    'points': None,
+    'points': 6,
     'suites': [   {   'cases': [   {   'code': '>>> def test_ddpm_schedule():\n'
                                                '...     def ddpm_schedules_gt(beta1, beta2, T):\n'
                                                '...         assert beta1 < beta2 < 1.0, "beta1 and beta2 must be in (0, 1)"\n'

@@ -1,7 +1,7 @@
 OK_FORMAT = True
 
 test = {   'name': 'q1',
-    'points': None,
+    'points': 6,
     'suites': [   {   'cases': [   {   'code': '>>> def test_vae():\n'
                                                '...     torch.manual_seed(0)\n'
                                                '...     torch.cuda.manual_seed_all(0)\n'

@@ -1,7 +1,7 @@
 OK_FORMAT = True
 
 test = {   'name': 'q2',
-    'points': None,
+    'points': 6,
     'suites': [   {   'cases': [   {   'code': '>>> def test_vae_loss():\n'
                                                '...     input1 = torch.tensor([[0., 1., 1., 0., 0.],\n'
                                                '...             [0., 1., 0., 0., 0.],\n'
